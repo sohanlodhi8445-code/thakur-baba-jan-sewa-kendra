@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thakur Baba Jan Sewa Kendra</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f1f5fb;color:#172554}
+header{background:#073b82;color:white;padding:22px 15px;text-align:center}
+header h2{margin:0 0 8px}
+nav{background:#fff;padding:13px;text-align:center}
+nav a{margin:8px;color:#073b82;text-decoration:none;font-weight:bold}
+.hero{background:#dbeafe;padding:35px 15px;text-align:center}
+.hero h1{color:#073b82}
+.container{padding:20px;max-width:950px;margin:auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px}
+.card{background:white;padding:20px 10px;text-align:center;border-radius:12px;box-shadow:0 2px 8px #ccd5e1}
+.card span{font-size:27px}
+.card h3{font-size:15px}
+button{background:#0756ad;color:white;border:0;padding:11px 18px;border-radius:7px;cursor:pointer}
+footer{background:#073b82;color:white;text-align:center;padding:20px;margin-top:25px}
+</style>
+</head>
+<body>
+<header>
+<h2>THAKUR BABA JAN SEWA KENDRA</h2>
+<p>आपकी सभी ऑनलाइन सेवाएँ एक ही जगह</p>
+</header>
+<nav>
+<a href="#home">होम</a>
+<a href="#services">सर्विस</a>
+<a href="#login">लॉगिन</a>
+<a href="#contact">संपर्क</a>
+</nav>
+<section class="hero" id="home">
+<h1>Welcome to Our Online Portal</h1>
+<p>सभी सरकारी एवं ऑनलाइन सेवाओं के लिए संपर्क करें।</p>
+<button onclick="document.getElementById('services').scrollIntoView()">सभी सेवाएँ देखें</button>
+</section>
+<div class="container" id="services">
+<h2>हमारी ऑनलाइन सेवाएँ</h2>
+<div class="grid">
+<div class="card"><span>🪪</span><h3>आधार सेवा</h3></div>
+<div class="card"><span>📄</span><h3>पैन कार्ड</h3></div>
+<div class="card"><span>🚗</span><h3>लर्निंग लाइसेंस</h3></div>
+<div class="card"><span>🌾</span><h3>किसान योजनाएँ</h3></div>
+<div class="card"><span>🏛️</span><h3>समग्र ID</h3></div>
+<div class="card"><span>📜</span><h3>आय जाति निवास</h3></div>
+<div class="card"><span>💳</span><h3>बिल भुगतान</h3></div>
+<div class="card"><span>🖨️</span><h3>ऑनलाइन प्रिंट</h3></div>
+</div>
+</div>
+<div class="container" id="login">
+<h2>Customer Login</h2>
+<p>ग्राहक लॉगिन सुविधा जल्द शुरू होगी।</p>
+<button onclick="alert('Customer Login जल्द शुरू होगा')">Login</button>
+</div>
+<div class="container" id="contact">
+<h2>संपर्क करें</h2>
+<p>Thakur Baba Jan Sewa Kendra</p>
+<p>मोबाइल: 9244632084</p>
+</div>
+<footer>
+<p>© 2026 Thakur Baba Jan Sewa Kendra</p>
+<p>All Rights Reserved</p>
+</footer>
+</body>
+</html>
